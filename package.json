@@ -1,0 +1,34 @@
+{
+  "name": "@leozhang325/ocs-bridge",
+  "version": "1.4.3",
+  "description": "Local bridge that lets OCS 网课助手 ask questions to the AGH LLM service.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Marcus83043",
+  "keywords": [
+    "agh",
+    "ocs",
+    "ocsjs",
+    "question-bank"
+  ],
+  "exports": "./index.mjs",
+  "agnes": {
+    "plugins": [
+      {
+        "name": "agh-ocs-bridge",
+        "export": "main",
+        "apiRange": "^5.0.0",
+        "inject": [
+          "tools"
+        ],
+        "author": "Marcus83043"
+      }
+    ],
+    "provides": [
+      "tool"
+    ]
+  },
+  "engines": {
+    "agh": ">=0.1.0 <0.2.0"
+  }
+}
